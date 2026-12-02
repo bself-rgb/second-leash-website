@@ -13,5 +13,20 @@
     "children": "Not yet confirmed",
     "care": "Female, not spayed. Active puppy needing attention, exercise and training. No medical concerns reported.",
     "description": "Freya Bell is seeking temporary care while her owner works toward stable housing. She enjoys playing and running. Her owner has offered transportation, supplies and assistance with care expenses. This is a temporary foster placement, not adoption."
+  },
+  {
+    "id": "luna-augusta",
+    "name": "Luna",
+    "status": "seeking",
+    "priority": "planned",
+    "area": "Augusta, Arkansas (owner's area)",
+    "age": "Approximately 1 year",
+    "breed": "Pit/Bully mix (owner reported)",
+    "duration": "Through December 31, 2026, possibly shorter",
+    "dogs": "Compatibility requires assessment; energetic around other dogs",
+    "cats": "Not yet confirmed",
+    "children": "Not yet confirmed",
+    "care": "Female, not spayed. High energy; needs exercise, attention and supervised play. Medical history not provided.",
+    "description": "Luna is a playful young dog seeking a temporary home while her family completes a move. Her owner reports that she listens fairly well and enjoys active play. Her owner can provide transportation and some food. Luna is not available for adoption; the goal is reunification."
   }
 ]
