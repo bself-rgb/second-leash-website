@@ -88,5 +88,20 @@
     "children": "Not yet confirmed",
     "care": "Mickey is neutered; Ollie is not neutered. Mickey is described as a loyal lap dog who does best with one person. Ollie is described as loving and social.",
     "description": "Mickey and Ollie need temporary foster care as soon as possible. Both enjoy blankets, cuddles and car rides. This is temporary care, not adoption."
+  },
+  {
+    "id": "dixie",
+    "name": "Dixie",
+    "status": "seeking",
+    "priority": "urgent",
+    "area": "Searcy, Arkansas",
+    "age": "Under 1 year",
+    "breed": "Lab mix",
+    "duration": "Through December 31, 2026",
+    "dogs": "Not yet confirmed",
+    "cats": "Not yet confirmed",
+    "children": "Not yet confirmed",
+    "care": "Female, not spayed. No medical concerns reported. Described as very gentle. Food, collars, leashes and toys available; transportation can be coordinated.",
+    "description": "Dixie is a young dog described as very gentle who needs a safe temporary foster home until she can be reunited with her family. She is not available for adoption."
   }
 ]
