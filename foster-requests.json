@@ -58,5 +58,20 @@
     "children": "Not yet confirmed",
     "care": "Male; neuter status and medical history unconfirmed. House-trained, high energy, whines when he needs to go outside.",
     "description": "Dawn needs a temporary foster while his owner attends to personal circumstances. He is an energetic young dog who needs exercise and attention. This is temporary care, not adoption."
+  },
+  {
+    "id": "chase",
+    "name": "Chase",
+    "status": "seeking",
+    "priority": "urgent",
+    "area": "Jonesboro, Arkansas",
+    "age": "2 years",
+    "breed": "Pit Bull/Labrador mix (owner reported)",
+    "duration": "At least 90 days; end date to be confirmed",
+    "dogs": "Reported good with other pets; introductions recommended",
+    "cats": "Cat-specific compatibility unconfirmed",
+    "children": "Reported good with children; supervision recommended due to jumping",
+    "care": "Male; neuter status unconfirmed. No medical needs reported. High energy, affectionate, may jump on people. Knows sit, paw and wait. Transportation assistance needed.",
+    "description": "Chase needs a temporary home while his owner secures stable housing. His owner reports no biting or food aggression. He has food, toys, a blanket and a crate available. He prefers blankets to dog beds. Temporary foster care only, with reunification as the goal."
   }
 ]
